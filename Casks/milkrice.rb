@@ -1,8 +1,8 @@
 cask "milkrice" do
   arch arm: "aarch64"
 
-  version "0.1.0"
-  sha256 "2c61a15c9b64e42a1a3eb1d511cc618f753048a94ac4179da58aae11c89cd8d1"
+  version "0.1.1"
+  sha256 "bc5111f6b92c5efcaa7b227f592232157e27dc10c792699fc6f472b1ebb3762d"
 
   url "https://github.com/thekindofme/milkrice/releases/download/v#{version}/Milkrice_#{version}_#{arch}.dmg"
   name "Milkrice"
